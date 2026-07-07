@@ -1,0 +1,78 @@
+site_name: 波浪理論教學
+site_url: https://yaericure.github.io/elliott-wave/
+repo_url: https://github.com/yaericure/elliott-wave
+site_description: 給看得懂圖表的人的艾略特波浪理論教學
+
+theme:
+  name: material
+  language: zh-TW
+  palette:
+    - scheme: default
+      primary: blue grey
+      toggle:
+        icon: material/brightness-7
+        name: 切換深色模式
+    - scheme: slate
+      primary: blue grey
+      toggle:
+        icon: material/brightness-4
+        name: 切換淺色模式
+  features:
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: zh-TW
+          default: true
+          name: 繁體中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Elliott Wave Guide
+          site_description: Elliott Wave theory for chart-literate readers
+          nav_translations:
+            首頁: Home
+            A. 波浪理論是什麼: A. What Is Elliott Wave Theory
+            B. 基本結構：5-3 波: "B. The Basic Structure: 5-3 Waves"
+            C. 三大鐵律與指引: C. The Three Rules and Guidelines
+            D. 推動浪的變形: D. Impulse Wave Variations
+            E. 修正浪的型態: E. Corrective Patterns
+            F. 波浪的層級與標記: F. Degrees and Labeling
+            G. 費波納契關係: G. Fibonacci Relationships
+            H. 實戰：數浪流程與常見錯誤: "H. In Practice: Counting Workflow and Common Errors"
+            I. 侷限與批評: I. Limitations and Criticism
+            J. 練習與參考資料: J. Practice and References
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - 首頁: index.md
+  - A. 波浪理論是什麼: a-what-is-elliott-wave.md
+  - B. 基本結構：5-3 波: b-basic-structure.md
+  - C. 三大鐵律與指引: c-rules-and-guidelines.md
+  - D. 推動浪的變形: d-impulse-variations.md
+  - E. 修正浪的型態: e-corrective-patterns.md
+  - F. 波浪的層級與標記: f-degrees-and-labeling.md
+  - G. 費波納契關係: g-fibonacci-relationships.md
+  - H. 實戰：數浪流程與常見錯誤: h-wave-counting-workflow.md
+  - I. 侷限與批評: i-limitations-and-criticism.md
+  - J. 練習與參考資料: j-practice-and-references.md
